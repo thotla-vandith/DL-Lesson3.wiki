@@ -25,3 +25,11 @@ In-class programming:
 1. Predict over one sample of data and check what will be the prediction for that. 
 • The actual value and the predicted value are the same. So which means our model is good. I have the actual value as unsupported and got the predicted value is unsupported.
 
+
+2.Plot loss and accuracy in Tensorboard. • Have loaded the logs into the specified folder in the drive and downloaded it into the local.
+
+• Then I have installed the tensorboard
+
+• Then I have used the tensorboard command to plot the loss and accuracy.
+
+• In the http://localhost:6006/#scalars we will get our plots for accuracy and loss.
